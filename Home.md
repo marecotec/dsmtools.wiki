@@ -4,10 +4,10 @@ The tools are largely maintained by Andy Davies of Bangor University. All tools 
 
 The tools are loosely grouped into the following:
 
-* Data Tools
+* [Data Tools](https://github.com/marbiouk/dsmtools/wiki/Data-Tools)
   * Tools for downloading, organising, extracting and converting spatial data.
 
-* Deep-sea SDM Tools
+* [Deep-sea SDM Tools](https://github.com/marbiouk/dsmtools/wiki/Deep-sea-SDM-Tools)
   * Specific tools for working with vertically gridded datasets, at least three (xy, z(depth)) but sometimes four dimensional (xy, z(depth) and t(time)).
 
 * Generic Tools
@@ -25,4 +25,3 @@ You can run these scripts in standalone mode, through Pycharm project or as an A
 #### Funding
 
 The development of this resource was supported by the SponGES project, which has received funding from the European Union’s Horizon 2020 research and innovation programme under grant agreement No 679849.
-
